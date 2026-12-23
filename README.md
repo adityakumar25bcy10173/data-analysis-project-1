@@ -5,9 +5,9 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/aditya25bcy10173-a11y/data-analysis-project-1"><img src="https://img.shields.io/github/stars/aditya25bcy10173-a11y/data-analysis-project-1?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/data-analysis-project-1/fork"><img src="https://img.shields.io/github/forks/aditya25bcy10173-a11y/data-analysis-project-1?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
-  <a href="https://github.com/aditya25bcy10173-a11y/data-analysis-project-1/issues"><img src="https://img.shields.io/github/issues/aditya25bcy10173-a11y/data-analysis-project-1?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
+  <a href="https://github.com/adityakumar25bcy10173/data-analysis-project-1"><img src="https://img.shields.io/github/stars/adityakumar25bcy10173/data-analysis-project-1?style=for-the-badge&logo=github&label=STARS&color=F59E0B" alt="GitHub stars"></a>
+  <a href="https://github.com/adityakumar25bcy10173/data-analysis-project-1/fork"><img src="https://img.shields.io/github/forks/adityakumar25bcy10173/data-analysis-project-1?style=for-the-badge&logo=github&color=0EA5E9" alt="GitHub forks"></a>
+  <a href="https://github.com/adityakumar25bcy10173/data-analysis-project-1/issues"><img src="https://img.shields.io/github/issues/adityakumar25bcy10173/data-analysis-project-1?style=for-the-badge&color=8B5CF6" alt="Open issues"></a>
 </p>
 
 
@@ -50,7 +50,7 @@ The notebook expects `insurance.csv` in the working directory. The columns refer
 ## Run locally
 
 ```bash
-git clone https://github.com/aditya25bcy10173-a11y/data-analysis-project-1.git
+git clone https://github.com/adityakumar25bcy10173/data-analysis-project-1.git
 cd data-analysis-project-1
 python -m venv .venv
 ```
